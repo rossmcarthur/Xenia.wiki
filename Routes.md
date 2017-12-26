@@ -31,6 +31,6 @@
 
 ## Reviews
 * `GET api/:spot_id/reviews` - gets all review information for given spot.
-* `DELETE api/:spot_id/reviews/:id` - deletes a review
-* `PATCH api/:spot_id/reviews/:id` - updates a current user's review
+* `DELETE api/:spot_id/reviews` - deletes a review
+* `PATCH api/:spot_id/reviews` - updates a current user's review
 * `POST api/:spot_id/reviews` - creates a new review
