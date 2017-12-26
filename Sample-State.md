@@ -54,12 +54,8 @@
          current_user: {
                          8: {
                             id: 8,
-                            username: "Joe",
-                            image_url: "www.joe.com",
-                            spots_id: [1, 5, 7], // spots owned. I feel like I might be doing to much with these 
-                                                 // last three.
-                            bookings_id: [2, 8], // bookings currently booked
-                            reviews_id: [5, 2, 1] // reviews made
+                            username: "Jim123"
+                            image_url: "www.Jim.com",
                             }
                         }
                  }
