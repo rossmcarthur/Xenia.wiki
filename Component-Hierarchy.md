@@ -1,31 +1,31 @@
 # General
 * App 
- ** NavBar
- ** Main Page
- ** Footer
- ** SearchContainer
+ * NavBar
+ * Main Page
+ * Footer
+ * SearchContainer
 
 # Session Form:
 * SessionButtonsContainer 
- ** SessionButtons 
- ** SessionForm
+ * SessionButtons 
+ * SessionForm
 
 # Bookings Index:
 * BookingsContainer
- ** BookingsIndex
- ** BookingsItem
+ * BookingsIndex
+ * BookingsItem
 * GoogleMaps
 
 # Profile Show:
 * ProfileContainer
- ** ProfileForm
+ * ProfileForm
 
 # Spot Show:
-** SpotContainer
- ** SpotShow
+* SpotContainer
+ * SpotShow
 * ReviewContainer
- ** ReviewIndex
- ** ReviewItem
+ * ReviewIndex
+ * ReviewItem
 * BookSpotForm
 
 # Profile Create/Edit:
