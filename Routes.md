@@ -7,14 +7,12 @@
 * `/spots/:spotId/review/new` - add a review to a spot
 * `/spots/:spotId/edit` - update a spot
 * `/users/:userId` - user profile
-* `/users/:userId/edit` - user profile edit
-* `/users/:userId/new` - create user profile
 
 # Api Endpoints Routes
 ## Users
 * `GET /api/user` - gets information about the user to display
 * `POST /api/users` - user Sign Up.
-* `PATCH /api/users/:id` - updates User information.
+* `PATCH /api/users` - updates User information.
 
 ## Spots
 * `GET /api/spots` - returns relevant spots (filtered by data/params)
