@@ -13,3 +13,28 @@
 | body | text | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+* has_many spots
+* has_many reviews
+* has_many bookings
+
+## `spots`
+| Column Name | Datatype | Details |
+| ----------- | -------- | ------- |
+| id          | integer  | not null, primary key |
+| title     | string  | not null, indexed |
+| address     | string  | not null |
+| body     | text  | not null |
+| image_url     | string  | not null |
+| host_id     | integer  | not null |
+| guests     | integer  | not null |
+| amenities  | string | array true, default [] |
+| price | integer | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+* belongs_to host
+* has_many bookings
+* has_many reviews
+
+## `bookings`
