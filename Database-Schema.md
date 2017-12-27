@@ -38,3 +38,31 @@
 * has_many reviews
 
 ## `bookings`
+
+| Column Name | Datatype | Details |
+| ----------- | -------- | ------- |
+| id          | integer  | not null, primary key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+| start_date | date | not null and must be before end_date |
+| end_date | date | not null and must be after start_date |
+| spot_id | integer | not null, foreign key, indexed |
+| booker_id | integer | not null, foreign key, indexed |
+
+* belongs_to booker
+* belongs_to spot
+
+## `reviews`
+
+| Column Name | Datatype | Details |
+| ----------- | -------- | ------- |
+| id          | integer  | not null, primary key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+| title | string| not null |
+| body | text | not null |
+| author_id | integer | not null, foreign key |
+| spot_id | integer | not null, foreign key |
+
+* belongs_to author
+* belongs_to spot
