@@ -1,39 +1,50 @@
 # General
 ## App 
- *  NavBar
-    - Main Page
-    - Footer
-    - SearchContainer
+ * NavBar
+ * Main Page
+ * Footer
+ * SearchContainer
 
 # Session Form:
-## SessionButtonsContainer 
- * SessionButtons 
- * SessionForm
+## `SessionFormContainer` + `SessionForm`  
+    * Route: `/login` or `/signup`
 
 # Bookings Index:
-## BookingsContainer
- * BookingsIndex
- * BookingsItem
-## GoogleMaps
+## `BookingsContainer` + `BookingIndex`
+    * Route: `/users/:userId/bookings/`
+    * State: `entities[:bookings]`
 
-# Profile Show:
-## ProfileContainer
- * ProfileForm
+## `BookingIndexItem`
+    * State: `entities[:bookings][:id]`
+
+# Profile:
+## `ProfileContainer` + `ProfileDisplay`
+    * Route: `/users/:userId`
+    * State: `entities[:session][:currentuserDisplay]`
 
 # Spot Show:
-## SpotContainer
- * SpotShow
-## ReviewContainer
- * ReviewIndex
- * ReviewItem
-## BookSpotForm
+## `SpotIndexContainer` + `SpotIndex`
+    * Route: `/`
+    * State: `entities[:spots]
 
-# Profile Create/Edit:
-* ProfileForm
+## `SpotIndexItem`
+    * State: `spots[:id]`
 
-# Review Create/Edit:
-* ReviewForm
-* Spot Container
+## `SpotDetailContainer` + `SpotDetail`
+    * Route: `/spots/:spotId
+    * State: `entities[:spots]
+ 
+
+# Reviews
+## `ReviewIndexContainer` + `ReviewIndex`
+    * Route: `/spots/:spotId`
+    * State: `entities[:reviews]
+
+## `ReviewIndexItem`
+    * State: `reviews[:id]`
+
+
+
 
 
  
