@@ -1,9 +1,9 @@
 # General
 ## App 
- * *  NavBar
- * Main Page
- * Footer
- * SearchContainer
+ *  NavBar
+ - Main Page
+ - Footer
+ - SearchContainer
 
 # Session Form:
 ## SessionButtonsContainer 
