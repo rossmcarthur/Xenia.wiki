@@ -1,6 +1,6 @@
 # General
 ## App 
- 1.  NavBar
+ * *  NavBar
  * Main Page
  * Footer
  * SearchContainer
