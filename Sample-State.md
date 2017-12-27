@@ -47,6 +47,8 @@
                     username: "Frank123",
                     image_url: "www.frank.com",
                     email: "franksmith@gmail.com",
+                    first_name: "Frank",
+                    last_name: "Costanza"
                   }
                 }  
             }
