@@ -2,7 +2,7 @@
 ## App 
  * NavBar
  * Main Page
-  * Footer
+ * Footer
  * SearchContainer
 
 # Session Form:
