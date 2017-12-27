@@ -19,29 +19,29 @@
 
 # Profile:
 ## `ProfileContainer` + `ProfileDisplay`
-    * Route: `/users/:userId`
-    * State: `entities[:session][:currentuserDisplay]`
+* Route: `/users/:userId`
+* State: `entities[:session][:currentuserDisplay]`
 
 # Spot Show:
 ## `SpotIndexContainer` + `SpotIndex`
-    * Route: `/`
-    * State: `entities[:spots]
+* Route: `/`
+* State: `entities[:spots]
 
 ## `SpotIndexItem`
-    * State: `spots[:id]`
+* State: `spots[:id]`
 
 ## `SpotDetailContainer` + `SpotDetail`
-    * Route: `/spots/:spotId
-    * State: `entities[:spots]
+* Route: `/spots/:spotId
+* State: `entities[:spots]
  
 
 # Reviews
 ## `ReviewIndexContainer` + `ReviewIndex`
-    * Route: `/spots/:spotId`
-    * State: `entities[:reviews]
+* Route: `/spots/:spotId`
+* State: `entities[:reviews]
 
 ## `ReviewIndexItem`
-    * State: `reviews[:id]`
+* State: `reviews[:id]`
 
 
 
