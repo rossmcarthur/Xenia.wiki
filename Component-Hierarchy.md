@@ -11,11 +11,11 @@
 
 # Bookings Index:
 ## `BookingsContainer` + `BookingIndex`
-    * Route: `/users/:userId/bookings/`
-    * State: `entities[:bookings]`
+* Route: `/users/:userId/bookings/`
+* State: `entities[:bookings]`
 
 ## `BookingIndexItem`
-    * State: `entities[:bookings][:id]`
+* State: `entities[:bookings][:id]`
 
 # Profile:
 ## `ProfileContainer` + `ProfileDisplay`
