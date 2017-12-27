@@ -25,20 +25,20 @@
 # Spot Show:
 ## `SpotIndexContainer` + `SpotIndex`
 * Route: `/`
-* State: `entities[:spots]
+* State: `entities[:spots]`
 
 ## `SpotIndexItem`
 * State: `spots[:id]`
 
 ## `SpotDetailContainer` + `SpotDetail`
-* Route: `/spots/:spotId
-* State: `entities[:spots]
+* Route: `/spots/:spotId`
+* State: `entities[:spots]`
  
 
 # Reviews
 ## `ReviewIndexContainer` + `ReviewIndex`
 * Route: `/spots/:spotId`
-* State: `entities[:reviews]
+* State: `entities[:reviews]`
 
 ## `ReviewIndexItem`
 * State: `reviews[:id]`
