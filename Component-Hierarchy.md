@@ -7,7 +7,7 @@
 
 # Session Form:
 ## `SessionFormContainer` + `SessionForm`  
-    * Route: `/login` or `/signup`
+* Route: `/login` or `/signup`
 
 # Bookings Index:
 ## `BookingsContainer` + `BookingIndex`
