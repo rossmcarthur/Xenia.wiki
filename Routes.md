@@ -23,12 +23,12 @@
 
 ## Bookings
 * `GET api/:user_id/bookings` - returns information
-* `DELETE api/:user_id/bookings` - removes booking information
+* `DELETE /api/:user_id/bookings/:id` - removes booking information
 * `PATCH /api/:user_id/bookings/:id` - updates booking information
 * `POST /api/:user_id/bookings` - creates booking
 
 ## Reviews
 * `GET api/:spot_id/reviews` - gets all review information for given spot.
-* `DELETE api/:spot_id/reviews` - deletes a review
-* `PATCH api/:spot_id/reviews` - updates a current user's review
-* `POST api/:spot_id/reviews` - creates a new review
+* `DELETE /api/:spot_id/reviews/:id` - deletes a review
+* `PATCH /api/:spot_id/reviews` - updates a current user's review
+* `POST /api/:spot_id/reviews` - creates a new review
